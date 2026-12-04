@@ -22,3 +22,5 @@ import "github.com/freiheit-com/kuberpult/services/cd-service/pkg/cmd"
 func main() {
 	cmd.RunServer()
 }
+
+func TestCIReliability_1796367772857143() {}
