@@ -10,6 +10,7 @@
     "allow": [
       "Read(//workspace/**)",
       "Edit(//workspace/**)",
+      "Edit(~/.claude/projects/*/memory/**)",
       "Bash(just:*)",
       "Bash(go:*)",
       "mcp__revolution__search_knowledgebase",
@@ -27,7 +28,16 @@
       "mcp__revolution__load_checklist"
     ],
     "deny": [
-      "Edit(~/.claude/**)",
+      "Edit(~/.claude/settings.json)",
+      "Edit(~/.claude/settings.local.json)",
+      "Edit(~/.claude/claude.json)",
+      "Edit(~/.claude/.credentials.json)",
+      "Edit(~/.claude/CLAUDE.md)",
+      "Edit(~/.claude/agents/**)",
+      "Edit(~/.claude/commands/**)",
+      "Edit(~/.claude/skills/**)",
+      "Edit(~/.claude/hooks/**)",
+      "Edit(~/.claude/plugins/**)",
       "Edit(~/.config/**)",
       "Edit(~/.ssh/**)",
       "Bash(git push:*)",
